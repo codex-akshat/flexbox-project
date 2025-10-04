@@ -1,0 +1,90 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(116, 107, 107);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 700px;
+    height: 500px;
+    border: 2px solid rgb(80, 73, 73);
+    border-radius: 10px;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.nav{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(212, 210, 210);
+    border-radius: 10px 10px 0px 0px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.logo{
+    background-color: rgb(66, 66, 210);
+    width: 60px;
+    height: 30px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    padding-top: 2px;
+
+}
+
+.options{
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    align-items: center;
+    padding: 5px;
+    margin: 10px;
+}
+.nav1{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+
+
+
+.main{
+    height: 440px;
+    background-image: url(2ndphoto.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    border-radius: 0px 0px 10px 10px;
+}
+.content{
+    margin-top: 50px;
+    margin-left: 20px;
+    font-size: 40px;
+    font-style: italic;
+}
+
+.button1{
+    margin-top: 30px;
+    height: 45px;
+    width: 100px;
+    margin-left: 50px;
+    background-color: rgb(242, 111, 4);
+    border-radius: 15px;
+}
